@@ -1,70 +1,228 @@
-# Getting Started with Create React App
+# ConnectDot – AI-Powered Career Development Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+ConnectDot is a full-stack career development platform designed to help students improve their technical skills, explore career opportunities, and prepare for placements. It brings learning, career guidance, assessments, and AI-powered assistance together in one platform.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+### 👤 User Authentication & Profile
+- User registration and login
+- Personal profile management
+- User-specific career information
 
-### `npm start`
+### 📚 Learning & Skill Development
+- Explore technical courses
+- Take assessments and evaluate knowledge
+- Discover learning opportunities
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 💼 Career & Job Guidance
+- Explore career paths in India and abroad
+- Discover job opportunities based on skills
+- Get guidance for career development
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🤖 AI Chat Assistant
+- AI-powered conversational assistant
+- Integrated with Ollama using the Qwen2.5 model
+- Helps users with programming, learning, and career-related questions
 
-### `npm test`
+### 📄 ResumeIQ – AI Resume Analyzer
+- Integrated ResumeIQ application for resume analysis
+- Upload PDF resumes
+- Analyze resumes against a target job role and job description
+- View job match scores
+- Identify matched and missing skills
+- Receive career insights and improvement suggestions
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🌐 Community Features
+- Technical content and reels
+- Community interaction
+- Explore and share learning-related content
 
-### `npm run build`
+## 🛠️ Technologies Used
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Frontend**
+- React.js
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+**Backend**
+- Python
+- Django
+- Django REST Framework
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+**Database**
+- MySQL
 
-### `npm run eject`
+**AI Integration**
+- Ollama
+- Qwen2.5 LLM
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**ResumeIQ Technologies**
+- React.js
+- Flask
+- SQLite
+- PyMuPDF
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Postman
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📂 Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```text
+ConnectDot/
+│
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── App.js
+│       ├── App.css
+│       ├── index.js
+│       └── index.css
+│
+├── backend/
+│   ├── manage.py
+│   ├── project/
+│   └── application/
+│
+└── README.md
+```
 
-## Learn More
+*Note: The folder names above are illustrative. Your actual project may use different names.*
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## ⚙️ Installation and Setup
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 1. Clone the Repository
 
-### Code Splitting
+```bash
+git clone https://github.com/jogeswari2615-oss/ConnectDot.git
+cd ConnectDot
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 2. Backend Setup
 
-### Analyzing the Bundle Size
+Navigate to the Django backend folder:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+cd backend
+```
 
-### Making a Progressive Web App
+Create and activate a virtual environment:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+python -m venv venv
+```
 
-### Advanced Configuration
+Windows PowerShell:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```powershell
+.\venv\Scripts\Activate.ps1
+```
 
-### Deployment
+Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+pip install -r requirements.txt
+```
 
-### `npm run build` fails to minify
+Run database migrations:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+python manage.py migrate
+```
+
+Start the Django server:
+
+```bash
+python manage.py runserver
+```
+
+Backend URL: `http://127.0.0.1:8000/`
+
+### 3. Frontend Setup
+
+Open another terminal and navigate to the React frontend folder:
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+Frontend URL: `http://localhost:3000/`
+
+*Use the actual frontend and backend folder names from your repository.*
+
+### 4. AI Chat Assistant Setup
+
+Make sure Ollama is installed and running. Download the model:
+
+```bash
+ollama pull qwen2.5:3b
+```
+
+Start Ollama if it is not already running:
+
+```bash
+ollama serve
+```
+
+### 5. ResumeIQ Setup
+
+ResumeIQ is integrated into ConnectDot through an iframe and runs as a separate application.
+
+Start its Flask backend:
+
+```bash
+cd backend
+python app.py
+```
+
+Start its React frontend in another terminal:
+
+```bash
+npm install
+npm run dev
+```
+
+ResumeIQ frontend: `http://localhost:5173/`
+
+ResumeIQ backend: `http://127.0.0.1:5000/`
+
+Make sure both ResumeIQ services are running to access the Resume Analysis section inside ConnectDot.
+
+## 🔄 Application Workflow
+
+1. Users register and log in to ConnectDot.
+2. They explore courses, assessments, and career opportunities.
+3. The AI assistant provides learning and career-related support.
+4. Users access ResumeIQ through the Resume Analysis section.
+5. They upload their resumes and compare them against job descriptions.
+6. ResumeIQ generates match scores, skill analysis, and career insights.
+
+## 🎯 Project Objective
+
+The main objective of ConnectDot is to provide students with a centralized platform for career development by combining technical learning, career exploration, AI assistance, and resume analysis.
+
+## 🔮 Future Enhancements
+
+- Personalized AI-based career recommendations
+- Advanced job recommendation system
+- More learning resources and assessments
+- Improved resume optimization
+- Real-time placement preparation tools
+
+## 👩‍💻 Developed By
+
+**Jogeswari C A**
+
+Computer Science and Engineering Student
+
+GitHub: [jogeswari2615-oss](https://github.com/jogeswari2615-oss)
+
+---
+
+*ConnectDot – Learn, Explore, Analyze, and Grow.*
