@@ -1,92 +1,135 @@
-ConnectDot
+# ConnectDot – AI-Powered Career Development Platform
 
-Overview
+ConnectDot is a full-stack career development platform designed to help students improve their technical skills, evaluate their knowledge, explore career opportunities, and prepare for placements through an integrated learning and career environment.
 
-ConnectDot is a full-stack web application designed to help students enhance their skills, assess their knowledge, and explore career opportunities through a centralized platform.
+The platform brings together learning resources, assessments, career exploration, an AI-powered chat assistant, and AI-based resume analysis.
 
-The project is developed using React for the frontend and Django for the backend.
+## Features
 
----
+### 1. User Authentication
+- User registration and login.
+- Personal profile management.
 
-Features
+### 2. Course Enrollment
+- Browse available courses.
+- Enroll in courses.
+- Explore learning opportunities.
 
-User Authentication
+### 3. Assessment Module
+- Attend technical assessments.
+- Evaluate assessment performance.
+- Track learning progress.
 
-- User Registration
-- User Login
-- Secure Authentication System
+### 4. Career and Job Exploration
+- Explore job opportunities.
+- Discover career paths.
+- Connect assessment performance with career preparation.
 
-Course Enrollment
+### 5. AI Chat Assistant
+- AI-powered conversational assistant.
+- Career and technical learning support.
+- Integrated using Ollama and the Qwen 2.5 model.
 
-- Browse available courses
-- Enroll in courses
-- Track learning activities
+### 6. Technical Reels
+- Reels-style technical learning interface.
+- Explore technical content.
 
-Assessment Module
+### 7. ResumeIQ – AI Resume Analysis
+ConnectDot integrates ResumeIQ as a separate resume analysis application.
 
-- Attend assessments
-- Score evaluation
-- Performance tracking
+ResumeIQ provides:
+- PDF resume upload and text extraction.
+- Resume analysis against job descriptions.
+- Job match score.
+- Matched and missing skill identification.
+- Career insights and improvement suggestions.
 
-Job Opportunities
+**Note:** ResumeIQ is maintained as a separate project and integrated into ConnectDot through an iframe.
 
-- Job recommendation interface based on assessment performance
-- Career-focused dashboard
+## Technologies Used
 
-AI Chat Interface (Prototype)
-
-- Student project discussion interface
-- AI-powered chat UI design
-
-Technical Reels Section (Prototype)
-
-- Technical content feed interface
-- Reels-style learning experience UI
-
----
-
-Technologies Used
-
-Frontend
-
+### ConnectDot Frontend
 - React.js
-- HTML
-- CSS
 - JavaScript
+- HTML5
+- CSS3
+- Axios
 
-Backend
-
-- Django
+### ConnectDot Backend
 - Python
+- Django
+- REST API
 
-Database
-
+### Database
 - MySQL
 
----
+### AI Integration
+- Ollama
+- Qwen 2.5 LLM
 
-Project Structure
+### Integrated ResumeIQ Application
+- React.js
+- Vite
+- Python
+- Flask
+- SQLite
+- PyMuPDF
 
-frontend/
-backend/
-README.md
+## Project Architecture
 
----
+ConnectDot and ResumeIQ operate as separate applications with independent frontend and backend services.
 
-Future Enhancements
+## Installation and Setup
 
-- Real AI chatbot integration
-- Dynamic technical reels content
-- Live job recommendation engine
-- Advanced analytics dashboard
-- Resume building assistance
+### ConnectDot Frontend
 
----
+```bash
+npm install
+npm start
+```
 
-Author
+### ConnectDot Backend
 
-Jogeswari C.A.
+```bash
+python manage.py runserver
+```
+
+### ResumeIQ Frontend
+
+```bash
+npm install
+npm run dev
+```
+
+### ResumeIQ Backend
+
+```bash
+cd backend
+python -m venv venv
+pip install -r requirements.txt
+python app.py
+```
+
+Activate the Python virtual environment before installing and running the ResumeIQ backend.
+
+**Note:** The commands and paths should be adjusted to match the actual project folder structure. All four services must be running for the complete local integration to work.
+
+## Future Enhancements
+
+- Advanced AI-based career recommendations.
+- More intelligent job matching.
+- Enhanced student performance analytics.
+- Additional AI-powered career preparation tools.
+- Cloud deployment and production integration.
+
+## Author
+
+**Jogeswari C.A.**
 
 Computer Science and Engineering Student
 
-Passionate about Full Stack Development, Data Structures & Algorithms, and Artificial Intelligence.
+Interested in Full Stack Development, Artificial Intelligence, Machine Learning, and Software Engineering.
+
+---
+
+**ConnectDot – Learn. Assess. Explore. Grow.**
