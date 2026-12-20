@@ -1,135 +1,70 @@
-# ConnectDot – AI-Powered Career Development Platform
+# Getting Started with Create React App
 
-ConnectDot is a full-stack career development platform designed to help students improve their technical skills, evaluate their knowledge, explore career opportunities, and prepare for placements through an integrated learning and career environment.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-The platform brings together learning resources, assessments, career exploration, an AI-powered chat assistant, and AI-based resume analysis.
+## Available Scripts
 
-## Features
+In the project directory, you can run:
 
-### 1. User Authentication
-- User registration and login.
-- Personal profile management.
+### `npm start`
 
-### 2. Course Enrollment
-- Browse available courses.
-- Enroll in courses.
-- Explore learning opportunities.
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-### 3. Assessment Module
-- Attend technical assessments.
-- Evaluate assessment performance.
-- Track learning progress.
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-### 4. Career and Job Exploration
-- Explore job opportunities.
-- Discover career paths.
-- Connect assessment performance with career preparation.
+### `npm test`
 
-### 5. AI Chat Assistant
-- AI-powered conversational assistant.
-- Career and technical learning support.
-- Integrated using Ollama and the Qwen 2.5 model.
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### 6. Technical Reels
-- Reels-style technical learning interface.
-- Explore technical content.
+### `npm run build`
 
-### 7. ResumeIQ – AI Resume Analysis
-ConnectDot integrates ResumeIQ as a separate resume analysis application.
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-ResumeIQ provides:
-- PDF resume upload and text extraction.
-- Resume analysis against job descriptions.
-- Job match score.
-- Matched and missing skill identification.
-- Career insights and improvement suggestions.
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-**Note:** ResumeIQ is maintained as a separate project and integrated into ConnectDot through an iframe.
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-## Technologies Used
+### `npm run eject`
 
-### ConnectDot Frontend
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Axios
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-### ConnectDot Backend
-- Python
-- Django
-- REST API
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-### Database
-- MySQL
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-### AI Integration
-- Ollama
-- Qwen 2.5 LLM
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-### Integrated ResumeIQ Application
-- React.js
-- Vite
-- Python
-- Flask
-- SQLite
-- PyMuPDF
+## Learn More
 
-## Project Architecture
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-ConnectDot and ResumeIQ operate as separate applications with independent frontend and backend services.
+To learn React, check out the [React documentation](https://reactjs.org/).
 
-## Installation and Setup
+### Code Splitting
 
-### ConnectDot Frontend
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-```bash
-npm install
-npm start
-```
+### Analyzing the Bundle Size
 
-### ConnectDot Backend
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-```bash
-python manage.py runserver
-```
+### Making a Progressive Web App
 
-### ResumeIQ Frontend
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-```bash
-npm install
-npm run dev
-```
+### Advanced Configuration
 
-### ResumeIQ Backend
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-```bash
-cd backend
-python -m venv venv
-pip install -r requirements.txt
-python app.py
-```
+### Deployment
 
-Activate the Python virtual environment before installing and running the ResumeIQ backend.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-**Note:** The commands and paths should be adjusted to match the actual project folder structure. All four services must be running for the complete local integration to work.
+### `npm run build` fails to minify
 
-## Future Enhancements
-
-- Advanced AI-based career recommendations.
-- More intelligent job matching.
-- Enhanced student performance analytics.
-- Additional AI-powered career preparation tools.
-- Cloud deployment and production integration.
-
-## Author
-
-**Jogeswari C.A.**
-
-Computer Science and Engineering Student
-
-Interested in Full Stack Development, Artificial Intelligence, Machine Learning, and Software Engineering.
-
----
-
-**ConnectDot – Learn. Assess. Explore. Grow.**
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
